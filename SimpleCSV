@@ -1,11 +1,11 @@
-Name,Age,Department,Salary,Join Date,City,Active
-John Smith,32,Engineering,85000,2022-01-15,New York,TRUE
-Sarah Johnson,28,Marketing,72000,2023-03-22,Chicago,TRUE
-Michael Brown,45,Engineering,110000,2018-07-10,San Francisco,TRUE
-Emily Davis,35,Sales,78000,2021-11-05,Boston,TRUE
-David Wilson,29,Marketing,68000,2024-01-08,Austin,TRUE
-Jessica Taylor,41,Engineering,105000,2019-04-18,Seattle,TRUE
-Robert Anderson,38,Sales,92000,2020-06-30,Denver,FALSE
-Amanda Martinez,26,Marketing,65000,2024-06-12,Portland,TRUE
-Christopher Lee,33,Engineering,95000,2021-09-25,New York,TRUE
-Laura Thomas,47,Sales,88000,2017-02-14,Chicago,FALSE
+Name,Age,Department,Salary,JoinDate,City,Active
+Alice,30,Engineering,75000,2020-01-15,New York,Yes
+Bob,25,Marketing,55000,2021-03-22,Chicago,Yes
+Charlie,35,Engineering,85000,2018-07-10,San Francisco,Yes
+Diana,28,Sales,60000,2022-05-18,Boston,Yes
+Eve,32,HR,65000,2019-11-30,Seattle,Yes
+Frank,40,Engineering,95000,2015-04-05,Austin,Yes
+Grace,27,Marketing,52000,2023-01-20,Denver,No
+Henry,33,Sales,70000,2020-08-14,New York,Yes
+Ivy,29,HR,62000,2021-06-25,Chicago,Yes
+Jack,38,Engineering,90000,2017-02-28,San Francisco,Yes
